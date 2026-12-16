@@ -7,6 +7,7 @@ I work in developer relations and speak at developer conferences. My talks look 
 - From Slides to Websites · DevRel Foundation Touchpoint, Nov 2026 · [video](https://youtu.be/gBekeTU86FA)
 - Certainty: The Bug We Don't Test For · XtremeJS, Nov 2026 · [video](https://youtu.be/uGuJ51o35Sw) · [slides](https://certainty-trap.vercel.app)
 - Your Brain Runs on Legacy Code · JSNation US and apidays FOST Toronto · [video](https://www.youtube.com/watch?v=nN2_8YOeFNw) · [slides](https://your-brain-runs-on-legacy-code.vercel.app)
+- Your Brain Is Lying to You · WeAreDevelopers San Jose, Sep 2026 · [video](https://www.youtube.com/live/NoyJm37VoJs) · [slides](https://your-brain-is-lying-to-you.vercel.app)
 - Coming up: DevFest London (Jan 2027) and Devworld Amsterdam (Jun 2027)
 
 **What I build**
