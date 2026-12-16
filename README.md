@@ -12,4 +12,4 @@ I work in developer relations and speak at developer conferences. My talks look 
 **What I build**
 - [talk-md](https://github.com/KateAstrid/talk-md): I build every talk as a website, and this is the open-source engine behind it.
 
-More talks, articles and podcasts at **[kate-astrid.com](https://kate-astrid.com)** · [YouTube](https://www.youtube.com/@rational.astrid) · [LinkedIn](https://www.linkedin.com/in/kate-astrid/)
+More talks, articles and podcasts at **[kate-astrid.com](https://kate-astrid.com)** · [YouTube](https://www.youtube.com/@rational.astrid) · [LinkedIn](https://www.linkedin.com/in/kate-astrid/) · [Dev.to](https://dev.to/kate_astrid)
