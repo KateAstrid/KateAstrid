@@ -10,6 +10,9 @@ I work in developer relations and speak at developer conferences. My talks look 
 - Your Brain Is Lying to You · WeAreDevelopers San Jose, Sep 2026 · [video](https://www.youtube.com/live/NoyJm37VoJs) · [slides](https://your-brain-is-lying-to-you.vercel.app)
 - Coming up: DevFest London (Jan 2027) and Devworld Amsterdam (Jun 2027)
 
+**What I write**
+- [Debugging Humans](https://www.linkedin.com/newsletters/7538915097071501312/): my monthly newsletter about what our brains get up to while we write code, and what helps.
+
 **What I build**
 - [talk-md](https://github.com/KateAstrid/talk-md): I build every talk as a website, and this is the open-source engine behind it.
 
